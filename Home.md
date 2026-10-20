@@ -1,6 +1,6 @@
 # [README.MD](https://github.com/rowynn-eu/fdnd-wcag-audit/blob/main/README.md)
 
-# [WCAG Audit](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal).
+# [WCAG Audit](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal)
 
 ## Samenvatting
 
