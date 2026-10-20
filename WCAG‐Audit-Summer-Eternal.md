@@ -1,0 +1,55 @@
+# Introductie
+Voor deze leertaak gaan we een toegankelijkheidstest uitvoeren voor de website Summer Eternal, een art collective en een 'worker' en 'player' owned studio die revolutionaire spellen willen ontwikkelen, zoals hun titel 'Red Rooster'.
+
+Ik heb voor de /redrooster.html pagina gekozen, omdat het de meest belangrijke pagina is voor een game studio omdat het hun nieuwe product aankondigt. 
+
+## Lighthouse Accessibility Test
+<img width="1200" height="auto" alt="image" src="https://github.com/user-attachments/assets/02a59a8d-c010-4602-9d3f-9a7a8b3e7e7b" />
+
+### CONTRAST
+#### Background and foreground colors do not have a sufficient contrast ratio.
+Het probleem ontstaat omdat er niet genoeg contrast is tussen de achtergrond en de accent kleur van de lettertypes. Om dit te verbeteren, zou je ``#B60A1C`` kunnen vervangen met ``#F42A3E``, omdat het lichter is, een contrast ratio heeft van ``5.2:1`` dat voldoet aan de minimum eis van ``4.5:1`` in het WCAG, maar natuurlijk hoe hoger hoe beter, zolang je het originele visie van het ontwerp kan behouden. ``#ff6171`` Zou ook een optie zijn voor een contrast van ``7.2:1``
+  
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/5116a7d7-89cd-4ea8-9eb9-233ca3b83598" />
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/8cfe7126-f62a-4a88-bd90-181788d95728" />
+
+
+#### Links rely on color to be distinguishable.
+Ik heb een vermoede dat dit een foutmelding is door Lighthouse, aangezien er wel een underline wordt toegevoegd aan de linkjes. Maar dan geldt het contrast ratio van hierboven nogsteeds.  
+  
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/8d5809d4-18b3-42a3-ad1d-eb2ae445c810" />
+
+### NAMES AND LABELS
+#### `<frame>` or `<iframe>` elements do not have a title.
+Ze gebruiken een <iframe> om een HTML bestand te nesten binnen het HTML bestand voor hun newsletter subscription service. Ik vind het een rare oplossing, want ze hadden `<form>` hiervoor kunnen gebruiken. Als oplossingen kunnen ze `title="email sign-up"` toevoegen, of een tekst dat meer inhoudelijk is over de content.
+
+#### Links do not have a discernible name
+Onderaan  in de footer maken ze gebruik van een aantal linkjes die titles ontbreken. Ze kunnen het een label geven zodat het meer toegankelijk is waar mensen op focussen en waar het naartoe gaat, in plaats van een lange URL. Dit kan met een `aria-label=` attribute dat uitleg waar het naar toe gaat.
+  
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/919f610d-200b-4d27-9b80-ed6e62d444b2" />
+
+### BEST PRACTICES
+#### Touch targets do not have sufficient size or spacing.
+Ze hebben een CSS carousel. Volgens [Deque University](https://dequeuniversity.com/rules/axe/4.12/target-size) is het belangrijk dat touch targets een grootte hebben van minimum 24px, of genoeg witruimte ertussen zodat mensen die moeite hebben met fijne hand bewegingen.
+<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/4f9ba0b3-6a44-4f11-8ef3-b678fa665ab1" />
+
+#### PASSED AUDITS
+Voor een website gemaakt met een [framer.com](https://framer.com/) template / door een AI Agent, zijn er toch een aantal voorwaarden waar het wel aan voldoet. Hieronder zijn er een paar opmerkelijke.
+- `Buttons have an accessible name`: Ik vind it heel interessant, aangezien andere linkjes en onderdelen van de website wel toegankelijke namen ontbreken.
+- `Elemens with role="none" or role="presentation" do not have conflicts`: Ook interessant, want het toont wel dat er aandacht wordt besteed welke elementen je wel of niet kan focusen.
+
+## Keyboard Navigatie Test
+
+Ondervindingen...
+
+## Screen Reader Test
+
+Ondervindingen...
+
+## Interactive Elements Test
+
+Ondervindingen...
+
+## Headings en Landmarks Test
+
+Ondervindingen...
