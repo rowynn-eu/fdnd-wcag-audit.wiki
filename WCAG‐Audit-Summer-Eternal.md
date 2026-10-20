@@ -4,6 +4,7 @@ Voor deze leertaak gaan we een toegankelijkheidstest uitvoeren voor de website S
 Ik heb voor de /redrooster.html pagina gekozen, omdat het de meest belangrijke pagina is voor een game studio omdat het hun nieuwe product aankondigt. 
 
 ## Lighthouse Accessibility Test
+  
 <img width="1200" height="auto" alt="image" src="https://github.com/user-attachments/assets/02a59a8d-c010-4602-9d3f-9a7a8b3e7e7b" />
 
 ### CONTRAST
@@ -31,6 +32,7 @@ Onderaan  in de footer maken ze gebruik van een aantal linkjes die titles ontbre
 ### BEST PRACTICES
 #### Touch targets do not have sufficient size or spacing.
 Ze hebben een CSS carousel. Volgens [Deque University](https://dequeuniversity.com/rules/axe/4.12/target-size) is het belangrijk dat touch targets een grootte hebben van minimum 24px, of genoeg witruimte ertussen zodat mensen die moeite hebben met fijne hand bewegingen.
+  
 <img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/4f9ba0b3-6a44-4f11-8ef3-b678fa665ab1" />
 
 #### PASSED AUDITS
