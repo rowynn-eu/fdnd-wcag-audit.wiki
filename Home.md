@@ -6,7 +6,7 @@
 
 Ik heb een toegankelijkheid test uitgevoerd voor de website SUMMER ETERNAL van hun pagina over RED ROOSTER en mijn ondervindingen hier genoteerd in deze Wiki. Boven aan kan je de [README.md](https://github.com/rowynn-eu/fdnd-wcag-audit/blob/main/README.md) bestand bekijken en de [WCAG Audit](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal).
 
-Daardoor ben ik achter gekomen dat deze website is gemaakt met 'framer', een dienst waar je websites kan ontwerpen met AI. 😵‍💫
+Belangrijk: Het is bekend geworden dat deze website is gemaakt met 'framer', een dienst waar je websites kan ontwerpen met AI. 😵‍💫
 
 ## Table of Contents
 
