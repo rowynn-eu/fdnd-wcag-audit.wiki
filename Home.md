@@ -1,7 +1,16 @@
-# [README.MD](https://github.com/rowynn-eu/fdnd-wcag-audit/blob/main/README.md)
+# ➡️ [WCAG Audit](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal)
 
-# [WCAG Audit](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal)
+# [README.MD](https://github.com/rowynn-eu/fdnd-wcag-audit/blob/main/README.md)
 
 ## Samenvatting
 
 Ik heb een toegankelijkheid test uitgevoerd en mijn ondervindingen hier genoteerd in min GitHub Wiki. Boven aan kan je de [README.md](https://github.com/rowynn-eu/fdnd-wcag-audit/blob/main/README.md) bestand bekijken en de [WCAG Audit](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal).
+
+## Table of Contents
+
+- [Introductie](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal#introductie)
+- [Lighthouse Test](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal#lighthouse-accessibility-test)
+- [Keyboard Navigatie Test](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal#keyboard-navigatie-test)
+- [Screen Reader Test](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal#screen-reader-test)
+- [Interactive Elements Test](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal#interactive-elements-test)
+- [Headings & Landmarks Test](https://github.com/rowynn-eu/fdnd-wcag-audit/wiki/WCAG%E2%80%90Audit-Summer-Eternal#headings-en-landmarks-test)
