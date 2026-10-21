@@ -35,6 +35,11 @@ Ze hebben een CSS carousel. Volgens [Deque University](https://dequeuniversity.c
   
 <img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/4f9ba0b3-6a44-4f11-8ef3-b678fa665ab1" />
 
+#### PASSED AUDITS
+Voor een website gemaakt met een [framer.com](https://framer.com/) template / door een AI Agent, zijn er toch een aantal voorwaarden waar het wel aan voldoet. Hieronder zijn er een paar opmerkelijke.
+- `Buttons have an accessible name`: Ik vind it heel interessant, aangezien andere linkjes en onderdelen van de website wel toegankelijke namen ontbreken.
+- `Elemens with role="none" or role="presentation" do not have conflicts`: Ook interessant, want het toont wel dat er aandacht wordt besteed welke elementen je wel of niet kan focussen.
+
 #### MANUAL CHECKS
 
 Voor meer informatie, bekijk de andere tests.
@@ -51,11 +56,6 @@ Lighthouse Checklist
 - [ ] Custom controls have associated labels
 - [ ] Custom controls have ARIA roles
 
-#### PASSED AUDITS
-Voor een website gemaakt met een [framer.com](https://framer.com/) template / door een AI Agent, zijn er toch een aantal voorwaarden waar het wel aan voldoet. Hieronder zijn er een paar opmerkelijke.
-- `Buttons have an accessible name`: Ik vind it heel interessant, aangezien andere linkjes en onderdelen van de website wel toegankelijke namen ontbreken.
-- `Elemens with role="none" or role="presentation" do not have conflicts`: Ook interessant, want het toont wel dat er aandacht wordt besteed welke elementen je wel of niet kan focusen.
-
 ## Keyboard Navigatie Test
 
 Volgens de DOM volgorde zijn er 67 elementen, 14 daarvan zijn verborgen onder een menu of custom interaction. Gelukkig, is het wel zo dat ze allemaal focusbaar zijn, en er aandacht is besteed dat op de rode elementen een blauwe focus style krijgt, en op de zwarte elementen een rode focus style.
@@ -69,6 +69,18 @@ A11Y Checklist
 
 ## Screen Reader Test
 
+### Afbeeldingen `<img>`
+
+Van wat ik heb kunnen zien wordt er (kort) uitgelegd, waar het plaatje over gaat en is het bijna altijd passend met de bijbehorende text. Het wordt niet herhaald, maar er zijn voorbeelden (bijvoorbeeld hieronder) waar de alt text niet overeenkomt met de context.
+
+A11Y Checklist
+- [x] Make sure that all `img` elements have an `alt` attribute.
+- [x] Make sure that decorative images use null `alt` (empty) attribute values.
+- [x] Provide a text alternative for complex images such as charts, graphs and maps.
+- [ ] For images containing text, make sure the alt description includes the image's text
+
+Het tekst omschrijft de 3d engine en de visie die ze hebben over de spel zelf, maar is niet concreet gerelateerd aan de context van het plaatje. `alt="Postcard from Arta-Tantor by Dominik Zdenkovic"`
+<img width="300" height="auto" alt="Screenshot 2026-10-21 at 10 04 21" src="https://github.com/user-attachments/assets/cb1d1125-5340-49c9-94c3-659e2392e969" />
 
 
 ## Interactive Elements Test
