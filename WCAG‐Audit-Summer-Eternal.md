@@ -77,10 +77,25 @@ A11Y Checklist resultaten
 - ✅ Make sure that all `img` elements have an `alt` attribute.
 - ✅ Make sure that decorative images use null `alt` (empty) attribute values.
 - ✅ Provide a text alternative for complex images such as charts, graphs and maps.
-- ❌ For images containing text, make sure the alt description includes the image's text
+- ✅ For images containing text, make sure the alt description includes the image's text
 
-Het tekst omschrijft de 3d engine en de visie die ze hebben over de spel zelf, maar is niet concreet gerelateerd aan de context van het plaatje. `alt="Postcard from Arta-Tantor by Dominik Zdenkovic"`
-<img width="300" height="auto" alt="Screenshot 2026-10-21 at 10 04 21" src="https://github.com/user-attachments/assets/cb1d1125-5340-49c9-94c3-659e2392e969" />
+Belangrijk: Ze hebben wel alt omschrijving gebruikt voor alle afbeeldingen op de website, maar ze hebben niet allemaal dezelfde eenheid aan aandacht gekregen. Ik denk dat een consistent stijl dat ze best had kunnen aanhouden is wat ze hadden gebruikt voor het laatste plaatje.
+
+```HTML
+<img decoding="auto" loading="lazy" width="1003" height="1400" 
+
+src="https://framerusercontent.com/images/4S92tjC8wdOTs09B4IhS6CxdsMI.jpg?width=1003&amp;height=1400" 
+
+alt="In-engine screen captures of an early prototype build of RPG Red Rooster by Summer Eternal" 
+
+style="display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:36.8% 50%;object-fit:cover">
+```
+
+### Controls & Labels
+
+Ze zijn niet consistent in het gebruik van de omschrijvingen van hun controls. Nog erger, onzichtbare controls worden gelezen als je de website probeert te navigeren per paragraaf. Verder is het heel vervelend om de inhoudelijke tekst te lezen, want je hoort steeds 'clickable graphic'. Verder, alles wat in het onderstaande graphic staat kan je niet lezen met een screen reader als je de website probeert te navigeren met een keyboard.  
+
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/f0d5df25-65e7-418a-8ea8-12c8c72df909" />
 
 
 ## Interactive Elements Test
