@@ -100,8 +100,57 @@ Ze zijn niet consistent in het gebruik van de omschrijvingen van hun controls. N
 
 ## Interactive Elements Test
 
-Ondervindingen...
+Ze zijn niet consistent in hun ontwerp keuzes hoe een carousel hoort eruit te zien, of hoe een knop, link or button eruit moet zien. Door affordances is het duidelijk dat het een link is, maar omdat ze een custom cursor gebruiken, weet de gebruiker niet of iets een link is als ze niet hun pointer kunnen zien veranderen.
+
+Verder voorbeelden van inconsistente links en hover states.
+  
+<img width="336" height="103" alt="vivaldi_y25r8yH6RD" src="https://github.com/user-attachments/assets/4ae203d5-eeac-459c-8a24-e5654e68d2d8" />
+<img width="376" height="76" alt="vivaldi_0vINebAqXD" src="https://github.com/user-attachments/assets/7229476b-ba2d-456a-9e1f-dbb2dfaeb29c" />
+<img width="189" height="63" alt="vivaldi_0w98vHNb21" src="https://github.com/user-attachments/assets/9e0ce6c7-af94-4fb4-9d61-965e3a756c7a" />
+/>
+<img width="381" height="192" alt="vivaldi_SEJOKhkbV7" src="https://github.com/user-attachments/assets/f9457682-e7c5-4a28-afb6-d2c445c3d6fa" />
+
 
 ## Headings en Landmarks Test
 
-Ondervindingen...
+<img width="352" height="198" alt="image" src="https://github.com/user-attachments/assets/30b4fb16-0da5-4b1c-8b68-cf2cb47b304b" />
+
+Hun header gebruik is prima, maar in het ontwerp zelf niet. Ze hadden elk h2 element kunnen zetten in hun eigen section parent, wat er dan zou voor verzorgen dat je landmark navigatie heb.
+
+Als voorbeeld....
+
+```HTML
+
+<main>
+    <h1> Red Rooster </h1>
+
+    <section>
+        <h2> A PHYSICS-DRIVEN RPG. </h2>
+        <p> Content... </p>
+    </section>
+
+    <section>
+        <h2> FIGHT FIRES TO GET TO THE TRUTH ABOUT THE WORLD. </h2>
+        <p> Content... </p>
+    </section>
+
+    <section>
+        <h2> SET FIRES TO GET TO THE TRUTH ABOUT YOURSELF. </h2>
+        <p> Content... </p>
+    </section>
+
+    <section>
+        <h2>  FIND YOUR FLOCK. </h2>
+        <p> Content... </p>
+    </section>
+
+    <section>
+        <h2> COME HOME TO THE ROOST. </h2>
+        <p> Content... </p>
+    </section>
+</main>
+
+
+## Conclusie
+
+Ten slot, is het een mooie website, maar geen goede website. Contrast is niet goed, en het is niet gemaakt met toegankelijkheid in mind. Helaas, pindakaas.
