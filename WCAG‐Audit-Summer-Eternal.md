@@ -45,16 +45,16 @@ Voor een website gemaakt met een [framer.com](https://framer.com/) template / do
 Voor meer informatie, bekijk de andere tests.
 
 Lighthouse Checklist
-- [x] Interactive controls are keyboard focusable
-- [ ] Interactive elements indicate their purpose and state
-- [x] The page has a logical tab order
-- [x] Visual order on the page follows DOM order
-- [x] User focus is not accidentally trapped in a region
-- [x] The user's focus is directed to new content added to the page
-- [x] HTML5 Landmark elements are used to improve navigation
-- [ ] Offscreen content is hidden from assistive technology
-- [ ] Custom controls have associated labels
-- [ ] Custom controls have ARIA roles
+- ✅ Interactive controls are keyboard focusable
+- ❌ Interactive elements indicate their purpose and state
+- ✅ The page has a logical tab order
+- ✅ Visual order on the page follows DOM order
+- ✅ User focus is not accidentally trapped in a region
+- ✅ The user's focus is directed to new content added to the page
+- ✅ HTML5 Landmark elements are used to improve navigation
+- ❌ Offscreen content is hidden from assistive technology
+- ❌ Custom controls have associated labels
+- ❌ Custom controls have ARIA roles
 
 ## Keyboard Navigatie Test
 
@@ -63,9 +63,9 @@ Volgens de DOM volgorde zijn er 67 elementen, 14 daarvan zijn verborgen onder ee
 Het nadeel is ook dat _alles_ focusbaar is, omdat niet alle onzichtbare elementen zijn verborgen.
 
 A11Y Checklist
-- [x] Make sure there is a visible focus style for interactive elements that are navigated to via keyboard input.
-- [x] Check to see that keyboard focus order matches the visual layout.
-- [ ] Remove invisible focusable elements.
+- ✅ Make sure there is a visible focus style for interactive elements that are navigated to via keyboard input.
+- ✅ Check to see that keyboard focus order matches the visual layout.
+- ❌ Remove invisible focusable elements.
 
 ## Screen Reader Test
 
@@ -74,10 +74,10 @@ A11Y Checklist
 Van wat ik heb kunnen zien wordt er (kort) uitgelegd, waar het plaatje over gaat en is het bijna altijd passend met de bijbehorende text. Het wordt niet herhaald, maar er zijn voorbeelden (bijvoorbeeld hieronder) waar de alt text niet overeenkomt met de context.
 
 A11Y Checklist
-- [x] Make sure that all `img` elements have an `alt` attribute.
-- [x] Make sure that decorative images use null `alt` (empty) attribute values.
-- [x] Provide a text alternative for complex images such as charts, graphs and maps.
-- [ ] For images containing text, make sure the alt description includes the image's text
+- ✅ Make sure that all `img` elements have an `alt` attribute.
+- ✅ Make sure that decorative images use null `alt` (empty) attribute values.
+- ✅ Provide a text alternative for complex images such as charts, graphs and maps.
+- ❌ For images containing text, make sure the alt description includes the image's text
 
 Het tekst omschrijft de 3d engine en de visie die ze hebben over de spel zelf, maar is niet concreet gerelateerd aan de context van het plaatje. `alt="Postcard from Arta-Tantor by Dominik Zdenkovic"`
 <img width="300" height="auto" alt="Screenshot 2026-10-21 at 10 04 21" src="https://github.com/user-attachments/assets/cb1d1125-5340-49c9-94c3-659e2392e969" />
