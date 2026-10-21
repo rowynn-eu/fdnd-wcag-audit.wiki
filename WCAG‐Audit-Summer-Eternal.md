@@ -48,8 +48,8 @@ Het nadeel is ook dat _alles_ focusbaar is, omdat niet alle onzichtbare elemente
 
 A11Y Checklist
 
-- [ x ] Make sure there is a visible focus style for interactive elements that are navigated to via keyboard input.
-- [ x ] Check to see that keyboard focus order matches the visual layout.
+- [x] Make sure there is a visible focus style for interactive elements that are navigated to via keyboard input.
+- [x] Check to see that keyboard focus order matches the visual layout.
 - [ ] Remove invisible focusable elements.
 
 Lighthouse Checklist
