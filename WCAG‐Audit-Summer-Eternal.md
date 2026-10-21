@@ -35,22 +35,9 @@ Ze hebben een CSS carousel. Volgens [Deque University](https://dequeuniversity.c
   
 <img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/4f9ba0b3-6a44-4f11-8ef3-b678fa665ab1" />
 
-#### PASSED AUDITS
-Voor een website gemaakt met een [framer.com](https://framer.com/) template / door een AI Agent, zijn er toch een aantal voorwaarden waar het wel aan voldoet. Hieronder zijn er een paar opmerkelijke.
-- `Buttons have an accessible name`: Ik vind it heel interessant, aangezien andere linkjes en onderdelen van de website wel toegankelijke namen ontbreken.
-- `Elemens with role="none" or role="presentation" do not have conflicts`: Ook interessant, want het toont wel dat er aandacht wordt besteed welke elementen je wel of niet kan focusen.
+#### MANUAL CHECKS
 
-## Keyboard Navigatie Test
-
-Volgens de DOM volgorde zijn er 67 elementen, 14 daarvan zijn verborgen onder een menu of custom interaction. Gelukkig, is het wel zo dat ze allemaal focusbaar zijn, en er aandacht is besteed dat op de rode elementen een blauwe focus style krijgt, en op de zwarte elementen een rode focus style.
-
-Het nadeel is ook dat _alles_ focusbaar is, omdat niet alle onzichtbare elementen zijn verborgen.
-
-A11Y Checklist
-
-- [x] Make sure there is a visible focus style for interactive elements that are navigated to via keyboard input.
-- [x] Check to see that keyboard focus order matches the visual layout.
-- [ ] Remove invisible focusable elements.
+Voor meer informatie, bekijk de andere tests.
 
 Lighthouse Checklist
 - [x] Interactive controls are keyboard focusable
@@ -63,6 +50,22 @@ Lighthouse Checklist
 - [ ] Offscreen content is hidden from assistive technology
 - [ ] Custom controls have associated labels
 - [ ] Custom controls have ARIA roles
+
+#### PASSED AUDITS
+Voor een website gemaakt met een [framer.com](https://framer.com/) template / door een AI Agent, zijn er toch een aantal voorwaarden waar het wel aan voldoet. Hieronder zijn er een paar opmerkelijke.
+- `Buttons have an accessible name`: Ik vind it heel interessant, aangezien andere linkjes en onderdelen van de website wel toegankelijke namen ontbreken.
+- `Elemens with role="none" or role="presentation" do not have conflicts`: Ook interessant, want het toont wel dat er aandacht wordt besteed welke elementen je wel of niet kan focusen.
+
+## Keyboard Navigatie Test
+
+Volgens de DOM volgorde zijn er 67 elementen, 14 daarvan zijn verborgen onder een menu of custom interaction. Gelukkig, is het wel zo dat ze allemaal focusbaar zijn, en er aandacht is besteed dat op de rode elementen een blauwe focus style krijgt, en op de zwarte elementen een rode focus style.
+
+Het nadeel is ook dat _alles_ focusbaar is, omdat niet alle onzichtbare elementen zijn verborgen.
+
+A11Y Checklist
+- [x] Make sure there is a visible focus style for interactive elements that are navigated to via keyboard input.
+- [x] Check to see that keyboard focus order matches the visual layout.
+- [ ] Remove invisible focusable elements.
 
 ## Screen Reader Test
 
