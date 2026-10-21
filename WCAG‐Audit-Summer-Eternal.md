@@ -42,11 +42,31 @@ Voor een website gemaakt met een [framer.com](https://framer.com/) template / do
 
 ## Keyboard Navigatie Test
 
-Ondervindingen...
+Volgens de DOM volgorde zijn er 67 elementen, 14 daarvan zijn verborgen onder een menu of custom interaction. Gelukkig, is het wel zo dat ze allemaal focusbaar zijn, en er aandacht is besteed dat op de rode elementen een blauwe focus style krijgt, en op de zwarte elementen een rode focus style.
+
+Het nadeel is ook dat _alles_ focusbaar is, omdat niet alle onzichtbare elementen zijn verborgen.
+
+A11Y Checklist
+
+- [ x ] Make sure there is a visible focus style for interactive elements that are navigated to via keyboard input.
+- [ x ] Check to see that keyboard focus order matches the visual layout.
+- [ ] Remove invisible focusable elements.
+
+Lighthouse Checklist
+- [x] Interactive controls are keyboard focusable
+- [ ] Interactive elements indicate their purpose and state
+- [x] The page has a logical tab order
+- [x] Visual order on the page follows DOM order
+- [x] User focus is not accidentally trapped in a region
+- [x] The user's focus is directed to new content added to the page
+- [x] HTML5 Landmark elements are used to improve navigation
+- [ ] Offscreen content is hidden from assistive technology
+- [ ] Custom controls have associated labels
+- [ ] Custom controls have ARIA roles
 
 ## Screen Reader Test
 
-Ondervindingen...
+
 
 ## Interactive Elements Test
 
