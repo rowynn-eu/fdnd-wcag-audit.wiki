@@ -44,7 +44,7 @@ Voor een website gemaakt met een [framer.com](https://framer.com/) template / do
 
 Voor meer informatie, bekijk de andere tests.
 
-Lighthouse Checklist
+Lighthouse checklist resultaten
 - ✅ Interactive controls are keyboard focusable
 - ❌ Interactive elements indicate their purpose and state
 - ✅ The page has a logical tab order
@@ -62,7 +62,7 @@ Volgens de DOM volgorde zijn er 67 elementen, 14 daarvan zijn verborgen onder ee
 
 Het nadeel is ook dat _alles_ focusbaar is, omdat niet alle onzichtbare elementen zijn verborgen.
 
-A11Y Checklist
+A11Y Checklist resultaten
 - ✅ Make sure there is a visible focus style for interactive elements that are navigated to via keyboard input.
 - ✅ Check to see that keyboard focus order matches the visual layout.
 - ❌ Remove invisible focusable elements.
@@ -73,7 +73,7 @@ A11Y Checklist
 
 Van wat ik heb kunnen zien wordt er (kort) uitgelegd, waar het plaatje over gaat en is het bijna altijd passend met de bijbehorende text. Het wordt niet herhaald, maar er zijn voorbeelden (bijvoorbeeld hieronder) waar de alt text niet overeenkomt met de context.
 
-A11Y Checklist
+A11Y Checklist resultaten
 - ✅ Make sure that all `img` elements have an `alt` attribute.
 - ✅ Make sure that decorative images use null `alt` (empty) attribute values.
 - ✅ Provide a text alternative for complex images such as charts, graphs and maps.
